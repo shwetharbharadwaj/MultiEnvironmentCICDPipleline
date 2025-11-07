@@ -4,7 +4,7 @@ const app = require('./app');
 describe('API Tests', () => {
   afterAll(done => {
     app.close();
-    done();
+    done();//test apo
   });
 
   test('GET / returns correct message', async () => {
